@@ -1,0 +1,23 @@
+body {
+    margin: 0px;
+    background-color: #F4F3EE;
+}
+
+.header {
+    height: 45px;
+    border-bottom: 1px solid black;
+    
+}
+
+.header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0px 12.5px;
+}
+
+.main_title {
+    margin: 0px;
+    text-align: left;
+    font-size: 20px;
+}
